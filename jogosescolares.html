@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jogos Escolares - Central de Jogos</title>
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-white text-dark d-flex flex-column min-vh-100">
+
+    <!-- Menu de navegação -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold text-success" href="index.html">
+                CENTRAL DE JOGOS
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-label="Abrir menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Início</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="competicoes.html">Competições</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold text-success"
+                            href="jogosescolares.html">Jogos Escolares</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <main class="flex-grow-1">
+
+        <!-- Apresentação -->
+        <section class="py-5 bg-success text-white text-center">
+
+            <div class="container">
+
+                <h1 class="fw-bold display-5">Jogos Escolares</h1>
+
+                <p class="lead">
+                    Represente sua escola e descubra o valor do trabalho em equipe.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Modalidades -->
+        <section class="py-5 bg-light">
+
+            <div class="container">
+
+                <h2 class="text-center fw-bold text-success mb-5">
+                    Modalidades em destaque
+                </h2>
+
+                <div class="row g-5 align-items-center justify-content-center">
+
+                    <!-- Card -->
+                    <div class="col-md-6 col-lg-5">
+
+                        <div class="card shadow rounded-3 h-100 border-0">
+
+                            <img src="img/Jogosescolares.png"
+                                class="card-img-top"
+                                alt="Competição de futsal">
+
+                            <div class="card-body text-center">
+
+                                <h5 class="card-title fw-bold text-success">
+                                    Futsal
+                                </h5>
+
+                                <p class="card-text text-muted">
+                                    Desenvolva suas habilidades, conheça
+                                    novas equipes e participe das competições
+                                    escolares de futsal.
+                                </p>
+
+                                <button type="button" class="btn btn-success"
+                                    data-bs-toggle="offcanvas"
+                                    data-bs-target="#detalhesFutsal">
+
+                                    Ver detalhes
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Orientações -->
+                    <div class="col-md-6 col-lg-5">
+
+                        <h3 class="fw-bold text-success mb-3">
+                            Antes de participar
+                        </h3>
+
+                        <p class="text-muted">
+                            Converse com o responsável pelos Jogos
+                            Escolares e confira as orientações.
+                        </p>
+
+                        <ul class="list-group">
+
+                            <li class="list-group-item">
+                                Verifique os requisitos de participação.
+                            </li>
+
+                            <li class="list-group-item">
+                                Organize sua equipe.
+                            </li>
+
+                            <li class="list-group-item">
+                                Conheça as regras da modalidade.
+                            </li>
+
+                            <li class="list-group-item">
+                                Acompanhe o calendário dos jogos.
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Benefícios dos Jogos Escolares -->
+        <section class="py-5 bg-white">
+
+            <div class="container">
+
+                <h2 class="text-center fw-bold text-success mb-4">
+                    O esporte dentro da escola
+                </h2>
+
+                <div class="row g-4 text-center">
+
+                    <div class="col-md-4">
+
+                        <h5 class="fw-bold text-success">Integração</h5>
+
+                        <p class="text-muted">
+                            Conheça novas pessoas e fortaleça
+                            a convivência entre estudantes.
+                        </p>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <h5 class="fw-bold text-success">Cooperação</h5>
+
+                        <p class="text-muted">
+                            Aprenda a trabalhar em equipe
+                            e a ajudar seus colegas.
+                        </p>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <h5 class="fw-bold text-success">Aprendizado</h5>
+
+                        <p class="text-muted">
+                            Desenvolva habilidades que vão
+                            além das quadras esportivas.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Offcanvas -->
+    <div class="offcanvas offcanvas-end" tabindex="-1"
+        id="detalhesFutsal">
+
+        <div class="offcanvas-header bg-success text-white">
+
+            <h5 class="offcanvas-title fw-bold">
+                Detalhes do Futsal
+            </h5>
+
+            <button type="button" class="btn-close btn-close-white"
+                data-bs-dismiss="offcanvas" aria-label="Fechar">
+            </button>
+
+        </div>
+
+        <div class="offcanvas-body">
+
+            <h5 class="fw-bold text-success">Sobre a modalidade</h5>
+
+            <p>
+                O futsal é um esporte coletivo disputado entre
+                duas equipes de cinco jogadores em quadra.
+            </p>
+
+            <hr>
+
+            <h5 class="fw-bold text-success">
+                Informações do evento
+            </h5>
+
+            <ul class="list-group mb-4">
+
+                <li class="list-group-item">
+                    <strong>Modalidade:</strong> Futsal
+                </li>
+
+                <li class="list-group-item">
+                    <strong>Jogadores em quadra:</strong> 5 por equipe
+                </li>
+
+                <li class="list-group-item">
+                    <strong>Data:</strong> A definir
+                </li>
+
+                <li class="list-group-item">
+                    <strong>Local:</strong> A definir
+                </li>
+
+                <li class="list-group-item">
+                    <strong>Inscrições:</strong> A definir
+                </li>
+
+            </ul>
+
+            <div class="alert alert-info">
+                Aguarde a divulgação das informações oficiais.
+            </div>
+
+            <h5 class="fw-bold text-success">
+                Como participar?
+            </h5>
+
+            <p>
+                Procure o responsável pelos Jogos Escolares
+                para obter informações sobre as equipes,
+                inscrições e requisitos.
+            </p>
+
+            <a href="index.html#agenda" class="btn btn-outline-success">
+                Consultar agenda
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- Rodapé -->
+    <footer class="bg-success text-white text-center py-4">
+
+        <div class="container">
+
+            <h5 class="fw-bold">CENTRAL DE JOGOS</h5>
+
+            <p class="mb-0">
+                Esporte, integração e participação.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
