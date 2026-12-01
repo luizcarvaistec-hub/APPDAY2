@@ -1,13 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Jogos Escolares - Central de Jogos</title>
-
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -16,299 +13,317 @@
 
     <!-- Menu de navegação -->
     <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
-
         <div class="container">
+            <a class="navbar-brand fw-bold text-success" href="index.html">CENTRAL DE JOGOS</a>
 
-            <a class="navbar-brand fw-bold text-success" href="index.html">
-                CENTRAL DE JOGOS
-            </a>
-
-            <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse" data-bs-target="#menu"
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
                 aria-label="Abrir menu">
-
                 <span class="navbar-toggler-icon"></span>
-
             </button>
 
             <div class="collapse navbar-collapse" id="menu">
-
                 <ul class="navbar-nav ms-auto">
-
                     <li class="nav-item">
                         <a class="nav-link" href="index.html">Início</a>
                     </li>
-
                     <li class="nav-item">
                         <a class="nav-link" href="competicoes.html">Competições</a>
                     </li>
-
                     <li class="nav-item">
-                        <a class="nav-link active fw-bold text-success"
-                            href="jogosescolares.html">Jogos Escolares</a>
+                        <a class="nav-link active fw-bold text-success" href="jogosescolares.html" aria-current="page">Jogos Escolares</a>
                     </li>
-
                 </ul>
-
             </div>
-
         </div>
-
     </nav>
 
-
     <main class="flex-grow-1">
-
         <!-- Apresentação -->
         <section class="py-5 bg-success text-white text-center">
-
             <div class="container">
-
-                <h1 class="fw-bold display-5">Jogos Escolares</h1>
-
-                <p class="lead">
-                    Represente sua escola e descubra o valor do trabalho em equipe.
-                </p>
-
+                <h1 class="display-5 fw-bold">Jogos Escolares</h1>
+                <p class="lead mb-0">Represente sua escola e descubra o valor do trabalho em equipe.</p>
             </div>
-
         </section>
 
-
-        <!-- Modalidades -->
+        <!-- Destaque e orientações -->
         <section class="py-5 bg-light">
-
             <div class="container">
-
-                <h2 class="text-center fw-bold text-success mb-5">
-                    Modalidades em destaque
-                </h2>
-
-                <div class="row g-5 align-items-center justify-content-center">
-
-                    <!-- Card -->
+                <h2 class="text-center fw-bold text-success mb-4">Modalidades em destaque</h2>
+                <div class="row g-4 align-items-center justify-content-center">
                     <div class="col-md-6 col-lg-5">
-
                         <div class="card shadow rounded-3 h-100 border-0">
-
-                            <img src="img/Jogosescolares.png"
-                                class="card-img-top"
-                                alt="Competição de futsal">
-
-                            <div class="card-body text-center">
-
-                                <h5 class="card-title fw-bold text-success">
-                                    Futsal
-                                </h5>
-
-                                <p class="card-text text-muted">
-                                    Desenvolva suas habilidades, conheça
-                                    novas equipes e participe das competições
-                                    escolares de futsal.
-                                </p>
-
-                                <button type="button" class="btn btn-success"
-                                    data-bs-toggle="offcanvas"
-                                    data-bs-target="#detalhesFutsal">
-
-                                    Ver detalhes
-
-                                </button>
-
+                            <img src="img/Jogosescolares.png" class="card-img-top" alt="Jogos escolares">
+                            <div class="card-body text-center d-flex flex-column">
+                                <h3 class="h5 card-title fw-bold text-success">Futsal</h3>
+                                <p class="card-text text-muted">Conheça as equipes e participe das competições escolares de futsal.</p>
+                                <button type="button" class="btn btn-success mt-auto align-self-center"
+                                    data-bs-toggle="offcanvas" data-bs-target="#detalhesFutsal"
+                                    aria-controls="detalhesFutsal">Ver detalhes</button>
                             </div>
-
                         </div>
-
                     </div>
-
-
-                    <!-- Orientações -->
                     <div class="col-md-6 col-lg-5">
-
-                        <h3 class="fw-bold text-success mb-3">
-                            Antes de participar
-                        </h3>
-
-                        <p class="text-muted">
-                            Converse com o responsável pelos Jogos
-                            Escolares e confira as orientações.
-                        </p>
-
+                        <h3 class="fw-bold text-success">Antes de participar</h3>
+                        <p class="text-muted">Confira as orientações da escola e converse com o responsável.</p>
                         <ul class="list-group">
-
-                            <li class="list-group-item">
-                                Verifique os requisitos de participação.
-                            </li>
-
-                            <li class="list-group-item">
-                                Organize sua equipe.
-                            </li>
-
-                            <li class="list-group-item">
-                                Conheça as regras da modalidade.
-                            </li>
-
-                            <li class="list-group-item">
-                                Acompanhe o calendário dos jogos.
-                            </li>
-
+                            <li class="list-group-item">Verifique os requisitos de participação.</li>
+                            <li class="list-group-item">Organize sua equipe.</li>
+                            <li class="list-group-item">Conheça as regras da modalidade.</li>
+                            <li class="list-group-item">Acompanhe o calendário dos jogos.</li>
                         </ul>
-
                     </div>
-
                 </div>
-
             </div>
-
         </section>
 
-
-        <!-- Benefícios dos Jogos Escolares -->
+        <!-- Sugestões de modalidades -->
         <section class="py-5 bg-white">
-
             <div class="container">
-
-                <h2 class="text-center fw-bold text-success mb-4">
-                    O esporte dentro da escola
-                </h2>
-
-                <div class="row g-4 text-center">
-
-                    <div class="col-md-4">
-
-                        <h5 class="fw-bold text-success">Integração</h5>
-
-                        <p class="text-muted">
-                            Conheça novas pessoas e fortaleça
-                            a convivência entre estudantes.
-                        </p>
-
+                <h2 class="text-center fw-bold text-success mb-3">Outras modalidades</h2>
+                <p class="text-center text-muted mb-4">Sugestões para futuras atividades. A oferta ainda depende da confirmação da escola.</p>
+                <div class="row g-4 justify-content-center">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow rounded-3 h-100 border-0">
+                            <div class="card-body text-center d-flex flex-column">
+                                <h3 class="h5 card-title fw-bold text-success">Vôlei</h3>
+                                <p class="card-text text-muted">Esporte coletivo em que as equipes tentam fazer a bola tocar a quadra adversária.</p>
+                                <p class="small text-muted">Modalidade sugerida — a confirmar</p>
+                                <button type="button" class="btn btn-success mt-auto align-self-center"
+                                    data-bs-toggle="offcanvas" data-bs-target="#detalhesVolei"
+                                    aria-controls="detalhesVolei">Ver detalhes</button>
+                            </div>
+                        </div>
                     </div>
-
-                    <div class="col-md-4">
-
-                        <h5 class="fw-bold text-success">Cooperação</h5>
-
-                        <p class="text-muted">
-                            Aprenda a trabalhar em equipe
-                            e a ajudar seus colegas.
-                        </p>
-
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow rounded-3 h-100 border-0">
+                            <div class="card-body text-center d-flex flex-column">
+                                <h3 class="h5 card-title fw-bold text-success">Basquete</h3>
+                                <p class="card-text text-muted">Esporte coletivo em que as equipes buscam marcar pontos na cesta adversária.</p>
+                                <p class="small text-muted">Modalidade sugerida — a confirmar</p>
+                                <button type="button" class="btn btn-success mt-auto align-self-center"
+                                    data-bs-toggle="offcanvas" data-bs-target="#detalhesBasquete"
+                                    aria-controls="detalhesBasquete">Ver detalhes</button>
+                            </div>
+                        </div>
                     </div>
-
-                    <div class="col-md-4">
-
-                        <h5 class="fw-bold text-success">Aprendizado</h5>
-
-                        <p class="text-muted">
-                            Desenvolva habilidades que vão
-                            além das quadras esportivas.
-                        </p>
-
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow rounded-3 h-100 border-0">
+                            <div class="card-body text-center d-flex flex-column">
+                                <h3 class="h5 card-title fw-bold text-success">Xadrez</h3>
+                                <p class="card-text text-muted">Jogo de estratégia disputado entre dois jogadores.</p>
+                                <p class="small text-muted">Modalidade sugerida — a confirmar</p>
+                                <button type="button" class="btn btn-success mt-auto align-self-center"
+                                    data-bs-toggle="offcanvas" data-bs-target="#detalhesXadrez"
+                                    aria-controls="detalhesXadrez">Ver detalhes</button>
+                            </div>
+                        </div>
                     </div>
-
                 </div>
-
             </div>
-
         </section>
 
+        <!-- Resultados e classificação -->
+        <section id="resultados" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center fw-bold text-success mb-3">Resultados e classificação</h2>
+                <p class="text-center text-muted mb-4">Acompanhe o desempenho dos Jogos Escolares quando os resultados forem publicados.</p>
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <h3 class="h5 fw-bold text-success">Últimas partidas</h3>
+                        <div class="table-responsive">
+                            <table class="table table-striped text-center align-middle">
+                                <thead class="table-success">
+                                    <tr><th scope="col">Evento</th><th scope="col">Partida</th><th scope="col">Resultado</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td colspan="3" class="text-muted py-3">Nenhum resultado publicado.</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <h3 class="h5 fw-bold text-success">Classificação geral</h3>
+                        <div class="table-responsive">
+                            <table class="table table-striped text-center align-middle">
+                                <thead class="table-success">
+                                    <tr><th scope="col">Posição</th><th scope="col">Equipe ou participante</th><th scope="col">Pontuação</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td colspan="3" class="text-muted py-3">Classificação ainda indisponível.</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <p class="small text-muted text-center mb-0">A classificação e os critérios de pontuação serão definidos pela organização.</p>
+            </div>
+        </section>
+
+        <!-- Dúvidas frequentes -->
+        <section class="py-5 bg-white">
+            <div class="container">
+                <h2 class="text-center fw-bold text-success mb-4">Dúvidas frequentes</h2>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="accordion" id="duvidas">
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#pergunta1" aria-expanded="false" aria-controls="pergunta1">Quem pode participar?</button>
+                                </h3>
+                                <div class="accordion-collapse collapse" id="pergunta1" data-bs-parent="#duvidas">
+                                    <div class="accordion-body">Os requisitos dependem da escola e do regulamento dos Jogos Escolares.</div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#pergunta2" aria-expanded="false" aria-controls="pergunta2">Posso escolher qualquer modalidade?</button>
+                                </h3>
+                                <div class="accordion-collapse collapse" id="pergunta2" data-bs-parent="#duvidas">
+                                    <div class="accordion-body">As modalidades sugeridas no site precisam ser confirmadas pela organização.</div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#pergunta3" aria-expanded="false" aria-controls="pergunta3">Como formar minha equipe?</button>
+                                </h3>
+                                <div class="accordion-collapse collapse" id="pergunta3" data-bs-parent="#duvidas">
+                                    <div class="accordion-body">Procure o professor ou responsável pelos jogos para receber as orientações.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
-
-    <!-- Offcanvas -->
-    <div class="offcanvas offcanvas-end" tabindex="-1"
-        id="detalhesFutsal">
-
+    <!-- Painel lateral: Detalhes do Futsal -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="detalhesFutsal"
+        aria-labelledby="titulodetalhesFutsal">
         <div class="offcanvas-header bg-success text-white">
-
-            <h5 class="offcanvas-title fw-bold">
-                Detalhes do Futsal
-            </h5>
-
+            <h2 class="h5 offcanvas-title fw-bold" id="titulodetalhesFutsal">Detalhes do Futsal</h2>
             <button type="button" class="btn-close btn-close-white"
-                data-bs-dismiss="offcanvas" aria-label="Fechar">
-            </button>
-
+                data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
         </div>
-
         <div class="offcanvas-body">
-
-            <h5 class="fw-bold text-success">Sobre a modalidade</h5>
-
-            <p>
-                O futsal é um esporte coletivo disputado entre
-                duas equipes de cinco jogadores em quadra.
-            </p>
-
+            <h3 class="h5 fw-bold text-success">Sobre</h3>
+            <p>Modalidade coletiva disputada entre duas equipes de cinco jogadores em quadra.</p>
             <hr>
-
-            <h5 class="fw-bold text-success">
-                Informações do evento
-            </h5>
-
+            <h3 class="h5 fw-bold text-success">Informações</h3>
             <ul class="list-group mb-4">
-
-                <li class="list-group-item">
-                    <strong>Modalidade:</strong> Futsal
-                </li>
-
-                <li class="list-group-item">
-                    <strong>Jogadores em quadra:</strong> 5 por equipe
-                </li>
-
-                <li class="list-group-item">
-                    <strong>Data:</strong> A definir
-                </li>
-
-                <li class="list-group-item">
-                    <strong>Local:</strong> A definir
-                </li>
-
-                <li class="list-group-item">
-                    <strong>Inscrições:</strong> A definir
-                </li>
-
+                <li class="list-group-item"><strong>Jogadores em quadra:</strong> 5 por equipe</li>
+                <li class="list-group-item"><strong>Data:</strong> A definir</li>
+                <li class="list-group-item"><strong>Local:</strong> A definir</li>
+                <li class="list-group-item"><strong>Inscrições:</strong> A definir</li>
             </ul>
-
-            <div class="alert alert-info">
-                Aguarde a divulgação das informações oficiais.
+            <h3 class="h5 fw-bold text-success">Como participar?</h3>
+            <p>Procure o responsável pelos Jogos Escolares para saber como formar uma equipe.</p>
+            <div class="alert alert-info small">As informações oficiais ainda não foram confirmadas.</div>
+            <div class="d-grid gap-2">
+                <a href="index.html#agenda" class="btn btn-outline-success">Consultar agenda</a>
             </div>
-
-            <h5 class="fw-bold text-success">
-                Como participar?
-            </h5>
-
-            <p>
-                Procure o responsável pelos Jogos Escolares
-                para obter informações sobre as equipes,
-                inscrições e requisitos.
-            </p>
-
-            <a href="index.html#agenda" class="btn btn-outline-success">
-                Consultar agenda
-            </a>
-
         </div>
-
     </div>
 
+    <!-- Painel lateral: Detalhes: Vôlei -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="detalhesVolei"
+        aria-labelledby="titulodetalhesVolei">
+        <div class="offcanvas-header bg-success text-white">
+            <h2 class="h5 offcanvas-title fw-bold" id="titulodetalhesVolei">Detalhes: Vôlei</h2>
+            <button type="button" class="btn-close btn-close-white"
+                data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
+        </div>
+        <div class="offcanvas-body">
+            <h3 class="h5 fw-bold text-success">Sobre</h3>
+            <p>Esporte coletivo em que as equipes tentam fazer a bola tocar a quadra adversária.</p>
+            <hr>
+            <h3 class="h5 fw-bold text-success">Informações</h3>
+            <ul class="list-group mb-4">
+                <li class="list-group-item"><strong>Formato:</strong> 6 por equipe em quadra</li>
+                <li class="list-group-item"><strong>Situação:</strong> Sugestão — não confirmada</li>
+                <li class="list-group-item"><strong>Data:</strong> A definir</li>
+                <li class="list-group-item"><strong>Local:</strong> A definir</li>
+                <li class="list-group-item"><strong>Inscrições:</strong> A definir</li>
+            </ul>
+            <h3 class="h5 fw-bold text-success">Como participar?</h3>
+            <p>Confirme com a escola se a modalidade será oferecida antes de buscar uma inscrição oficial.</p>
+            <div class="alert alert-info small">As informações oficiais ainda não foram confirmadas.</div>
+            <div class="d-grid gap-2">
+                <a href="index.html#agenda" class="btn btn-outline-success">Consultar agenda</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Painel lateral: Detalhes: Basquete -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="detalhesBasquete"
+        aria-labelledby="titulodetalhesBasquete">
+        <div class="offcanvas-header bg-success text-white">
+            <h2 class="h5 offcanvas-title fw-bold" id="titulodetalhesBasquete">Detalhes: Basquete</h2>
+            <button type="button" class="btn-close btn-close-white"
+                data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
+        </div>
+        <div class="offcanvas-body">
+            <h3 class="h5 fw-bold text-success">Sobre</h3>
+            <p>Esporte coletivo em que as equipes buscam marcar pontos na cesta adversária.</p>
+            <hr>
+            <h3 class="h5 fw-bold text-success">Informações</h3>
+            <ul class="list-group mb-4">
+                <li class="list-group-item"><strong>Formato:</strong> 5 por equipe em quadra</li>
+                <li class="list-group-item"><strong>Situação:</strong> Sugestão — não confirmada</li>
+                <li class="list-group-item"><strong>Data:</strong> A definir</li>
+                <li class="list-group-item"><strong>Local:</strong> A definir</li>
+                <li class="list-group-item"><strong>Inscrições:</strong> A definir</li>
+            </ul>
+            <h3 class="h5 fw-bold text-success">Como participar?</h3>
+            <p>Confirme com a escola se a modalidade será oferecida antes de buscar uma inscrição oficial.</p>
+            <div class="alert alert-info small">As informações oficiais ainda não foram confirmadas.</div>
+            <div class="d-grid gap-2">
+                <a href="index.html#agenda" class="btn btn-outline-success">Consultar agenda</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Painel lateral: Detalhes: Xadrez -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="detalhesXadrez"
+        aria-labelledby="titulodetalhesXadrez">
+        <div class="offcanvas-header bg-success text-white">
+            <h2 class="h5 offcanvas-title fw-bold" id="titulodetalhesXadrez">Detalhes: Xadrez</h2>
+            <button type="button" class="btn-close btn-close-white"
+                data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
+        </div>
+        <div class="offcanvas-body">
+            <h3 class="h5 fw-bold text-success">Sobre</h3>
+            <p>Jogo de estratégia disputado entre dois jogadores.</p>
+            <hr>
+            <h3 class="h5 fw-bold text-success">Informações</h3>
+            <ul class="list-group mb-4">
+                <li class="list-group-item"><strong>Formato:</strong> Individual</li>
+                <li class="list-group-item"><strong>Situação:</strong> Sugestão — não confirmada</li>
+                <li class="list-group-item"><strong>Data:</strong> A definir</li>
+                <li class="list-group-item"><strong>Local:</strong> A definir</li>
+                <li class="list-group-item"><strong>Inscrições:</strong> A definir</li>
+            </ul>
+            <h3 class="h5 fw-bold text-success">Como participar?</h3>
+            <p>Confirme com a escola se a modalidade será oferecida antes de buscar uma inscrição oficial.</p>
+            <div class="alert alert-info small">As informações oficiais ainda não foram confirmadas.</div>
+            <div class="d-grid gap-2">
+                <a href="index.html#agenda" class="btn btn-outline-success">Consultar agenda</a>
+            </div>
+        </div>
+    </div>
 
     <!-- Rodapé -->
     <footer class="bg-success text-white text-center py-4">
-
         <div class="container">
-
             <h5 class="fw-bold">CENTRAL DE JOGOS</h5>
-
-            <p class="mb-0">
-                Esporte, integração e participação.
-            </p>
-
+            <p class="mb-0">Esporte, integração e participação.</p>
         </div>
-
     </footer>
-
 
     <script src="js/bootstrap.bundle.min.js"></script>
 

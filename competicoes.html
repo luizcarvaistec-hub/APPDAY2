@@ -1,13 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Competições - Central de Jogos</title>
-
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -16,291 +13,175 @@
 
     <!-- Menu de navegação -->
     <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
-
         <div class="container">
+            <a class="navbar-brand fw-bold text-success" href="index.html">CENTRAL DE JOGOS</a>
 
-            <a class="navbar-brand fw-bold text-success" href="index.html">
-                CENTRAL DE JOGOS
-            </a>
-
-            <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse" data-bs-target="#menu"
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
                 aria-label="Abrir menu">
-
                 <span class="navbar-toggler-icon"></span>
-
             </button>
 
             <div class="collapse navbar-collapse" id="menu">
-
                 <ul class="navbar-nav ms-auto">
-
                     <li class="nav-item">
                         <a class="nav-link" href="index.html">Início</a>
                     </li>
-
                     <li class="nav-item">
-                        <a class="nav-link active fw-bold text-success"
-                            href="competicoes.html">Competições</a>
+                        <a class="nav-link active fw-bold text-success" href="competicoes.html" aria-current="page">Competições</a>
                     </li>
-
                     <li class="nav-item">
                         <a class="nav-link" href="jogosescolares.html">Jogos Escolares</a>
                     </li>
-
                 </ul>
-
             </div>
-
         </div>
-
     </nav>
 
-
     <main class="flex-grow-1">
-
         <!-- Apresentação -->
         <section class="py-5 bg-success text-white text-center">
-
             <div class="container">
-
-                <h1 class="fw-bold display-5">Competições</h1>
-
-                <p class="lead">
-                    Novos desafios, novas experiências e novas conquistas.
-                </p>
-
+                <h1 class="display-5 fw-bold">Competições</h1>
+                <p class="lead mb-0">Novos desafios, novas experiências e novas conquistas.</p>
             </div>
-
         </section>
 
-
-        <!-- Campeonatos -->
+        <!-- Destaque e orientações -->
         <section class="py-5 bg-light">
-
             <div class="container">
-
-                <h2 class="text-center fw-bold text-success mb-5">
-                    Campeonatos em destaque
-                </h2>
-
-                <div class="row g-5 align-items-center justify-content-center">
-
-                    <!-- Card -->
+                <h2 class="text-center fw-bold text-success mb-4">Campeonatos em destaque</h2>
+                <div class="row g-4 align-items-center justify-content-center">
                     <div class="col-md-6 col-lg-5">
-
                         <div class="card shadow rounded-3 h-100 border-0">
-
-                            <img src="img/fundo-competicoes.png"
-                                class="card-img-top"
-                                alt="Arena de competições">
-
-                            <div class="card-body text-center">
-
-                                <h5 class="card-title fw-bold text-success">
-                                    Campeonatos
-                                </h5>
-
-                                <p class="card-text text-muted">
-                                    Conheça as competições, desenvolva suas
-                                    habilidades e descubra como participar.
-                                </p>
-
-                                <button type="button" class="btn btn-success"
-                                    data-bs-toggle="offcanvas"
-                                    data-bs-target="#detalhesCampeonatos">
-
-                                    Ver detalhes
-
-                                </button>
-
+                            <img src="img/fundo-competicoes.png" class="card-img-top" alt="Arena de competições">
+                            <div class="card-body text-center d-flex flex-column">
+                                <h3 class="h5 card-title fw-bold text-success">Campeonatos</h3>
+                                <p class="card-text text-muted">Conheça as competições e descubra como participar.</p>
+                                <button type="button" class="btn btn-success mt-auto align-self-center"
+                                    data-bs-toggle="offcanvas" data-bs-target="#detalhesCampeonatos"
+                                    aria-controls="detalhesCampeonatos">Ver detalhes</button>
                             </div>
-
                         </div>
-
                     </div>
-
-
-                    <!-- Orientações -->
                     <div class="col-md-6 col-lg-5">
-
-                        <h3 class="fw-bold text-success mb-3">
-                            Antes de competir
-                        </h3>
-
-                        <p class="text-muted">
-                            Prepare-se para participar e conheça
-                            as orientações importantes.
-                        </p>
-
+                        <h3 class="fw-bold text-success">Antes de competir</h3>
+                        <p class="text-muted">Prepare-se para participar e conheça as orientações importantes.</p>
                         <ul class="list-group">
-
-                            <li class="list-group-item">
-                                Confira as modalidades disponíveis.
-                            </li>
-
-                            <li class="list-group-item">
-                                Verifique o período de inscrições.
-                            </li>
-
-                            <li class="list-group-item">
-                                Conheça as regras da competição.
-                            </li>
-
-                            <li class="list-group-item">
-                                Respeite os demais participantes.
-                            </li>
-
+                            <li class="list-group-item">Confira as modalidades disponíveis.</li>
+                            <li class="list-group-item">Verifique o período de inscrições.</li>
+                            <li class="list-group-item">Conheça as regras da competição.</li>
+                            <li class="list-group-item">Respeite os demais participantes.</li>
                         </ul>
-
                     </div>
-
                 </div>
-
             </div>
-
         </section>
 
-
-        <!-- Informações adicionais -->
-        <section class="py-5 bg-white">
-
+        <!-- Resultados e classificação -->
+        <section id="resultados" class="py-5 bg-white">
             <div class="container">
-
-                <h2 class="text-center fw-bold text-success mb-4">
-                    O que valorizamos
-                </h2>
-
-                <div class="row g-4 text-center">
-
-                    <div class="col-md-4">
-
-                        <h5 class="fw-bold text-success">Respeito</h5>
-
-                        <p class="text-muted">
-                            Valorize seus adversários e respeite as regras.
-                        </p>
-
+                <h2 class="text-center fw-bold text-success mb-3">Resultados e classificação</h2>
+                <p class="text-center text-muted mb-4">Acompanhe o desempenho dos campeonatos quando os resultados forem publicados.</p>
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <h3 class="h5 fw-bold text-success">Últimas partidas</h3>
+                        <div class="table-responsive">
+                            <table class="table table-striped text-center align-middle">
+                                <thead class="table-success">
+                                    <tr><th scope="col">Evento</th><th scope="col">Partida</th><th scope="col">Resultado</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td colspan="3" class="text-muted py-3">Nenhum resultado publicado.</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
                     </div>
-
-                    <div class="col-md-4">
-
-                        <h5 class="fw-bold text-success">Dedicação</h5>
-
-                        <p class="text-muted">
-                            Desenvolva suas habilidades e supere desafios.
-                        </p>
-
+                    <div class="col-lg-6">
+                        <h3 class="h5 fw-bold text-success">Classificação geral</h3>
+                        <div class="table-responsive">
+                            <table class="table table-striped text-center align-middle">
+                                <thead class="table-success">
+                                    <tr><th scope="col">Posição</th><th scope="col">Equipe ou participante</th><th scope="col">Pontuação</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td colspan="3" class="text-muted py-3">Classificação ainda indisponível.</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
                     </div>
-
-                    <div class="col-md-4">
-
-                        <h5 class="fw-bold text-success">Participação</h5>
-
-                        <p class="text-muted">
-                            Aproveite a experiência independentemente
-                            do resultado.
-                        </p>
-
-                    </div>
-
                 </div>
-
+                <p class="small text-muted text-center mb-0">A classificação e os critérios de pontuação serão definidos pela organização.</p>
             </div>
-
         </section>
 
+        <!-- Dúvidas frequentes -->
+        <section class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center fw-bold text-success mb-4">Dúvidas frequentes</h2>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="accordion" id="duvidas">
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#pergunta1" aria-expanded="false" aria-controls="pergunta1">As inscrições estão abertas?</button>
+                                </h3>
+                                <div class="accordion-collapse collapse" id="pergunta1" data-bs-parent="#duvidas">
+                                    <div class="accordion-body">As datas ainda não foram confirmadas. Acompanhe os comunicados da organização.</div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#pergunta2" aria-expanded="false" aria-controls="pergunta2">Como posso saber as regras?</button>
+                                </h3>
+                                <div class="accordion-collapse collapse" id="pergunta2" data-bs-parent="#duvidas">
+                                    <div class="accordion-body">Consulte o regulamento oficial quando for divulgado e procure a organização responsável.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
-
-    <!-- Offcanvas -->
-    <div class="offcanvas offcanvas-end" tabindex="-1"
-        id="detalhesCampeonatos">
-
+    <!-- Painel lateral: Detalhes dos campeonatos -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="detalhesCampeonatos"
+        aria-labelledby="titulodetalhesCampeonatos">
         <div class="offcanvas-header bg-success text-white">
-
-            <h5 class="offcanvas-title fw-bold">
-                Detalhes dos campeonatos
-            </h5>
-
+            <h2 class="h5 offcanvas-title fw-bold" id="titulodetalhesCampeonatos">Detalhes dos campeonatos</h2>
             <button type="button" class="btn-close btn-close-white"
-                data-bs-dismiss="offcanvas" aria-label="Fechar">
-            </button>
-
+                data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
         </div>
-
         <div class="offcanvas-body">
-
-            <h5 class="fw-bold text-success">Sobre</h5>
-
-            <p>
-                Os campeonatos proporcionam oportunidades
-                de competição, aprendizado e integração.
-            </p>
-
+            <h3 class="h5 fw-bold text-success">Sobre</h3>
+            <p>Os campeonatos promovem a competição, o aprendizado e a integração.</p>
             <hr>
-
-            <h5 class="fw-bold text-success">
-                Informações do evento
-            </h5>
-
+            <h3 class="h5 fw-bold text-success">Informações</h3>
             <ul class="list-group mb-4">
-
-                <li class="list-group-item">
-                    <strong>Modalidades:</strong> A definir
-                </li>
-
-                <li class="list-group-item">
-                    <strong>Data:</strong> A definir
-                </li>
-
-                <li class="list-group-item">
-                    <strong>Local:</strong> A definir
-                </li>
-
-                <li class="list-group-item">
-                    <strong>Inscrições:</strong> A definir
-                </li>
-
+                <li class="list-group-item"><strong>Modalidades:</strong> A definir</li>
+                <li class="list-group-item"><strong>Data:</strong> A definir</li>
+                <li class="list-group-item"><strong>Local:</strong> A definir</li>
+                <li class="list-group-item"><strong>Inscrições:</strong> A definir</li>
             </ul>
-
-            <div class="alert alert-info">
-                Aguarde a divulgação das informações oficiais.
+            <h3 class="h5 fw-bold text-success">Como participar?</h3>
+            <p>Consulte a organização e acompanhe os avisos sobre o regulamento e as inscrições.</p>
+            <div class="alert alert-info small">As informações oficiais ainda não foram confirmadas.</div>
+            <div class="d-grid gap-2">
+                <a href="index.html#agenda" class="btn btn-outline-success">Consultar agenda</a>
             </div>
-
-            <h5 class="fw-bold text-success">
-                Como participar?
-            </h5>
-
-            <p>
-                Consulte a organização responsável e acompanhe
-                as informações divulgadas na agenda esportiva.
-            </p>
-
-            <a href="index.html#agenda" class="btn btn-outline-success">
-                Consultar agenda
-            </a>
-
         </div>
-
     </div>
-
 
     <!-- Rodapé -->
     <footer class="bg-success text-white text-center py-4">
-
         <div class="container">
-
             <h5 class="fw-bold">CENTRAL DE JOGOS</h5>
-
-            <p class="mb-0">
-                Esporte, integração e participação.
-            </p>
-
+            <p class="mb-0">Esporte, integração e participação.</p>
         </div>
-
     </footer>
-
 
     <script src="js/bootstrap.bundle.min.js"></script>
 
